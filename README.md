@@ -5,22 +5,36 @@ The application accepts any TOSEC-style GDI, Redump-style CUE/BIN, or compressed
 
 ## Table of Contents
 1. [Latest Version](https://github.com/DerekPascarella/UniversalDreamcastPatcher#latest-version)
-2. [Changelog](https://github.com/DerekPascarella/UniversalDreamcastPatcher#changelog)
-3. [Current Features](https://github.com/DerekPascarella/UniversalDreamcastPatcher#current-features)
-4. [Roadmap](https://github.com/DerekPascarella/UniversalDreamcastPatcher#roadmap)
-5. [Applying Patches](https://github.com/DerekPascarella/UniversalDreamcastPatcher#applying-patches)
-6. [Building Patches](https://github.com/DerekPascarella/UniversalDreamcastPatcher#building-patches)
+2. [Running on Windows 7](https://github.com/DerekPascarella/UniversalDreamcastPatcher#running-on-windows-7)
+3. [Changelog](https://github.com/DerekPascarella/UniversalDreamcastPatcher#changelog)
+4. [Current Features](https://github.com/DerekPascarella/UniversalDreamcastPatcher#current-features)
+5. [Roadmap](https://github.com/DerekPascarella/UniversalDreamcastPatcher#roadmap)
+6. [Applying Patches](https://github.com/DerekPascarella/UniversalDreamcastPatcher#applying-patches)
+7. [Building Patches](https://github.com/DerekPascarella/UniversalDreamcastPatcher#building-patches)
    - [Automatic Method](https://github.com/DerekPascarella/UniversalDreamcastPatcher#automatic-method)
    - [Manual Method](https://github.com/DerekPascarella/UniversalDreamcastPatcher#manual-method)
-7. [Editing IP.BIN](https://github.com/DerekPascarella/UniversalDreamcastPatcher#editing-ipbin)
-8. [Converting Disc Images](https://github.com/DerekPascarella/UniversalDreamcastPatcher#converting-disc-images)
+8. [Editing IP.BIN](https://github.com/DerekPascarella/UniversalDreamcastPatcher#editing-ipbin)
+9. [Converting Disc Images](https://github.com/DerekPascarella/UniversalDreamcastPatcher#converting-disc-images)
    - [Single Mode](https://github.com/DerekPascarella/UniversalDreamcastPatcher#single-mode)
    - [Batch Mode](https://github.com/DerekPascarella/UniversalDreamcastPatcher#batch-mode)
    - [Using External DAT Files](https://github.com/DerekPascarella/UniversalDreamcastPatcher#using-external-dat-files)
-9. [Legal and Licensing](https://github.com/DerekPascarella/UniversalDreamcastPatcher#legal-and-licensing)
+10. [Legal and Licensing](https://github.com/DerekPascarella/UniversalDreamcastPatcher#legal-and-licensing)
 
 ## Latest Version
 The latest version of Universal Dreamcast Patcher is [2.1.9](https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/tag/2.1.9).
+
+## Running on Windows 7
+Universal Dreamcast Patcher is built on .NET 8, which does not properly support Windows 7. On Windows 7, a [known .NET bug](https://github.com/dotnet/runtime/issues/79469) causes the application to consume a large amount of memory at launch, which can freeze the entire system and require a hard reset.
+
+Windows 7 users can avoid this by using the launcher below, which starts the application with settings that avoid the bug.
+
+1. Download the Windows 7 launcher package that matches the version of Universal Dreamcast Patcher you downloaded (`win-x64` or `win-x86`):
+   - [64-bit (win-x64)](https://github.com/DerekPascarella/UniversalDreamcastPatcher/blob/main/UniversalDreamcastPatcher-Win7-Launcher-x64.zip?raw=true)
+   - [32-bit (win-x86)](https://github.com/DerekPascarella/UniversalDreamcastPatcher/blob/main/UniversalDreamcastPatcher-Win7-Launcher-x86.zip?raw=true)
+2. Extract `clrgc.dll` and `UniversalDreamcastPatcher-Win7.bat` into the same folder as `UniversalDreamcastPatcher.exe`.
+3. Launch the application by double-clicking `UniversalDreamcastPatcher-Win7.bat` instead of `UniversalDreamcastPatcher.exe`.
+
+Continue using the launcher after updating to a newer version.
 
 ## Changelog
 - **Version 2.1.9** (2026-11-12)
